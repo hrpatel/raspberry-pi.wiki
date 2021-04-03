@@ -1,6 +1,8 @@
 Resources
 * Step by step guide - https://medium.com/@amadmalik/installing-kubernetes-on-raspberry-pi-k3s-and-docker-on-ubuntu-20-04-ef51e5e56
-* WTF missing linux modules - https://github.com/k3s-io/k3s/issues/2082
+* WTF missing linux modules
+  * https://github.com/k3s-io/k3s/issues/2082
+  * https://www.raspberrypi.org/forums/viewtopic.php?t=303502
 
 Procedure
 
