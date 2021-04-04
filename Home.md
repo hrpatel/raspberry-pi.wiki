@@ -1,1 +1,1 @@
-Welcome to the raspberry-pi wiki!
+Notes, resources and thoughts collected while setting up `sol`
