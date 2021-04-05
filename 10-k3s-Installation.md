@@ -10,4 +10,6 @@ Procedure
     ```bash
     cgroup_enable=cpuset cgroup_enable=memory cgroup_memory=1
     ```
-*  Fix issue from the `WTF missing linux modules` (I used the official Raspberry Pi image tool to install Ubuntu 20.04 LTS) 
+* Fix issue from the `WTF missing linux modules` (I used the official Raspberry Pi image tool to install Ubuntu 20.04 LTS) 
+* Make `~/.kube/config` file
+* Install k9s
