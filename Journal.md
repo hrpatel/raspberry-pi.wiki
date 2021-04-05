@@ -17,3 +17,5 @@ Notes, resources and thoughts collected while setting up `sol`
   * Error: kernel modules missing
 * [Rename](https://github.com/hrpatel/raspberry-pi/wiki/00-Ubuntu-20.04-LTS-Installation) `system-boot` partition on SSD.
   * `coredns:1.8.0` broken due to Docker hub [outage](https://github.com/k3s-io/k3s/issues/3145)
+* Manually edit `coredns` deployment to `1.7.1` tag
+  * _success-kid_
