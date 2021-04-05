@@ -16,5 +16,4 @@ Notes, resources and thoughts collected while setting up `sol`
 * [Enable](https://github.com/hrpatel/raspberry-pi/wiki/00-Ubuntu-20.04-LTS-Installation) container support
   * Error: kernel modules missing
 * [Rename](https://github.com/hrpatel/raspberry-pi/wiki/00-Ubuntu-20.04-LTS-Installation) `system-boot` partition on SSD.
-  * _whoohoo_
-
+  * `coredns:1.8.0` broken due to Docker hub [outage](https://github.com/k3s-io/k3s/issues/3145)
