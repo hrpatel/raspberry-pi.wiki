@@ -10,5 +10,8 @@ Notes and resources for installing Helm charts
 * Sonarr
 * Jackett
 * Rtorrent/Flood
+* Pihole
+  * https://subtlepseudonym.medium.com/pi-hole-on-kubernetes-87fc8cdeeb2e
+  * https://github.com/MoJo2600/pihole-kubernetes
 
 # Procedure
