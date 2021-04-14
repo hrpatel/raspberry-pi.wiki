@@ -2,6 +2,12 @@
 Notes, resources and thoughts collected while setting up `sol`
 
 # Log
+## 20210413
+* Deploy ArgoCD
+  * Arm64 support is broken (See: https://blog.dasrecht.net/2021/03/20/arm64-k3s-the-pitfalls/)
+* Deploy Portainer
+  * Enable kubernetes support
+
 ## 20210405
 * Install `k9s`
 * Manually edit `coredns` deployment to `1.7.1` tag
