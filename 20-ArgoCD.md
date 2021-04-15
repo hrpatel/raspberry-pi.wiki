@@ -5,8 +5,11 @@ Resources and notes gathered while installing ArgoCD
 
 # Resources
 
-* https://github.com/argoproj/argo-cd/issues/4211
-* 
+* https://documentation.portainer.io/v2.0/deploy/ceinstallk8s/* 
 
 # Procedure
-
+* Create copy of `https://github.com/argoproj/argo-cd/blob/master/manifests/install.yaml`
+* Modify:
+  * Use `arm64` container
+  * Add `LoadBalancer` to `argocd-server` service
+* Follow [Getting Started](https://argo-cd.readthedocs.io/en/stable/getting_started/) to apply manifest
