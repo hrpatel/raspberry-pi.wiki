@@ -2,8 +2,7 @@
 Resources and notes gathered while installing Portainer
 
 # Resources
-
-* https://github.com/argoproj/argo-cd/issues/4211
+* https://documentation.portainer.io/v2.0/deploy/ceinstallk8s/
 
 # Procedure
 * Deploy using YAML manifest with support for a `LoadBalancer`
