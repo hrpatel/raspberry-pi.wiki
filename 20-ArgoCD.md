@@ -13,4 +13,11 @@ Resources and notes gathered while installing ArgoCD
 * Modify:
   * Use `arm64` container
   * Add `LoadBalancer` to `argocd-server` service
+  * Change service port to non-default http/https
+  * Fix redis container by running as user `999` (`Error: container has runAsNonRoot and image will run as root`)
 * Follow [Getting Started](https://argo-cd.readthedocs.io/en/stable/getting_started/) to apply manifest
+    ```
+    kubectl apply -n argocd -f install.yaml
+    ```
+
+
