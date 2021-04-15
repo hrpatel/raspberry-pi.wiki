@@ -4,7 +4,6 @@ Notes, resources and thoughts collected while setting up `sol`
 # Log
 ## 20210414
 * Uninstall portainer
-* Install `helm` snap  ---!!
 * Deploy ArgoCD
 
 
