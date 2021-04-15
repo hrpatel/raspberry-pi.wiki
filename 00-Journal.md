@@ -2,6 +2,12 @@
 Notes, resources and thoughts collected while setting up `sol`
 
 # Log
+## 20210414
+* Uninstall portainer
+* Install `helm` snap  ---!!
+* Deploy ArgoCD
+
+
 ## 20210413
 * Deploy ArgoCD
   * Arm64 support is broken (See: https://blog.dasrecht.net/2021/03/20/arm64-k3s-the-pitfalls/)
