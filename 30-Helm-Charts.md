@@ -15,3 +15,11 @@ Notes and resources for installing Helm charts
   * https://github.com/MoJo2600/pihole-kubernetes
 
 # Procedure
+
+## Pihole
+* Clone `pihole-kubernetes`
+* Customize
+* Add repo to ArgoCD
+* Create ArgoCD App
+* Sync
+
