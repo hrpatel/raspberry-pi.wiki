@@ -2,6 +2,10 @@
 Notes, resources and thoughts collected while setting up `sol`
 
 # Log
+## 20210415
+* Clone `pihole-kubernetes` and customize
+* Deploy to ArgoCD
+
 ## 20210414
 * Uninstall portainer
 * Deploy ArgoCD
