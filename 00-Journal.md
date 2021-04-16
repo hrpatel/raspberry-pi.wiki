@@ -5,7 +5,7 @@ Notes, resources and thoughts collected while setting up `sol`
 ## 20210414
 * Uninstall portainer
 * Deploy ArgoCD
-
+* Take over management of ArgoCD with ArgoCD
 
 ## 20210413
 * Deploy ArgoCD
