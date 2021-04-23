@@ -15,6 +15,7 @@ Notes and resources for installing Helm charts
 * Pihole
   * https://subtlepseudonym.medium.com/pi-hole-on-kubernetes-87fc8cdeeb2e
   * https://github.com/MoJo2600/pihole-kubernetes
+  * https://discourse.pi-hole.net/t/enabling-https-for-your-pi-hole-web-interface/5771
 
 # Procedure
 
