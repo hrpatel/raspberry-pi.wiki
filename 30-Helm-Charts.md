@@ -8,7 +8,9 @@ Notes and resources for installing Helm charts
 * Flood
   * https://github.com/jesec/flood/discussions/120
 * Sonarr
+  * https://smarthomepursuits.com/configure-jackett-with-sonarr/
 * Jackett
+  * https://smarthomepursuits.com/configure-jackett-with-sonarr/
 * Rtorrent/Flood
 * Pihole
   * https://subtlepseudonym.medium.com/pi-hole-on-kubernetes-87fc8cdeeb2e
@@ -22,4 +24,4 @@ Notes and resources for installing Helm charts
 * Add repo to ArgoCD
 * Create ArgoCD App
 * Sync
-
+* Customize (`values-sol.yaml`) to customize ports/etc. 
