@@ -2,6 +2,9 @@
 Notes, resources and thoughts collected while setting up `sol`
 
 # Log
+## 20210422
+* Update pihole deployment to expose DNS and web admin ports
+
 ## 20210415
 * Clone `pihole-kubernetes` and customize
 * Deploy to ArgoCD
