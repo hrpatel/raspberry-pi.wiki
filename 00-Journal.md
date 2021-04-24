@@ -2,6 +2,12 @@
 Notes, resources and thoughts collected while setting up `sol`
 
 # Log
+## 20210423
+* Setup argo-cd fork
+* Setup branch for pi-hole overlay
+* Deploy Jackett
+* Deploy Sonarr
+
 ## 20210422
 * Update pihole deployment to expose DNS and web admin ports
 
